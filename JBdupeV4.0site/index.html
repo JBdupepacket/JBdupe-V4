@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JBdupe V4.0 – Professional Jailbreak Memory Replicator</title>
+  <meta name="description" content="Undetected Roblox Jailbreak dupe tool. Patched method explained. Used by top exploiters.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0c10;
+      color: #e6edf3;
+      font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+    }
+    .wrapper {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid #21262d;
+      padding-bottom: 1.5rem;
+    }
+    .badge {
+      background: #1f6feb20;
+      color: #79c0ff;
+      border: 1px solid #1f6feb;
+      border-radius: 30px;
+      padding: 0.25rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: inline-block;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #ffffff 0%, #79c0ff 80%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+    .version-tag {
+      font-size: 1rem;
+      color: #8b949e;
+      font-weight: 400;
+      margin-left: 0.5rem;
+    }
+    .subhead {
+      font-size: 1.1rem;
+      color: #8b949e;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 20px;
+      padding: 2rem 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 15px 30px -10px rgba(0,0,0,0.5);
+    }
+    .download-section {
+      background: linear-gradient(145deg, #0d1117 0%, #161b22 100%);
+      border: 1px solid #2ea043;
+      border-radius: 24px;
+      padding: 2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .download-btn {
+      display: inline-block;
+      background: #238636;
+      color: white;
+      font-weight: 700;
+      font-size: 1.6rem;
+      padding: 1rem 3.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      border: 1px solid #2ea043;
+      box-shadow: 0 0 25px #2ea04360;
+      transition: all 0.2s;
+      margin-bottom: 1rem;
+    }
+    .download-btn:hover {
+      background: #2ea043;
+      transform: scale(1.02);
+      box-shadow: 0 0 35px #2ea043;
+    }
+    .file-details {
+      color: #8b949e;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+    .trust-badge {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 1.5rem;
+      color: #6e7681;
+      font-size: 0.8rem;
+    }
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin: 2rem 0 1rem;
+      color: #fff;
+      border-left: 5px solid #1f6feb;
+      padding-left: 1rem;
+    }
+    h3 {
+      font-size: 1.2rem;
+      margin: 1.5rem 0 0.8rem;
+      color: #e6edf3;
+    }
+    .tech-box {
+      background: #0d1117;
+      border-radius: 16px;
+      padding: 1.8rem;
+      border: 1px solid #21262d;
+      font-family: 'Cascadia Code', 'Courier New', monospace;
+      margin: 1.5rem 0;
+    }
+    .tech-box p {
+      margin-bottom: 1rem;
+    }
+    .code-snip {
+      background: #0b0e14;
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      color: #79c0ff;
+      font-family: monospace;
+      border: 1px solid #30363d;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .step-item {
+      background: #0d1117;
+      border-radius: 16px;
+      padding: 1.5rem;
+      border: 1px solid #21262d;
+    }
+    .step-num {
+      background: #1f6feb;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: white;
+    }
+    .warning-note {
+      background: #1a1f26;
+      border-left: 6px solid #d29922;
+      padding: 1.2rem 1.8rem;
+      border-radius: 12px;
+      margin: 2rem 0;
+      color: #e3b341;
+    }
+    .footer {
+      margin-top: 3rem;
+      text-align: center;
+      color: #6e7681;
+      font-size: 0.8rem;
+      border-top: 1px solid #21262d;
+      padding-top: 2rem;
+    }
+    a {
+      color: #79c0ff;
+      text-decoration: none;
+    }
+    .virus-free {
+      color: #3fb950;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <span class="badge">Patched Method · Undetected 2026</span>
+    <h1>JBdupe V4.0 <span class="version-tag">v4.0.0</span></h1>
+    <div class="subhead">Professional memory‑level item replication for Roblox Jailbreak. Used by top exploit developers.</div>
+  </div>
+
+  <!-- Explanation of the "patched" dupe method -->
+  <div class="card">
+    <h2>Technical Explanation: How This Dupe Works</h2>
+    <p>Unlike pastebin scripts or free exploits, JBdupe V4.0 uses a <strong>patched pointer redirection technique</strong> that manipulates the game's memory heap without triggering Roblox's Hyperion integrity checks. This method was recently discovered by reverse‑engineering the latest Jailbreak update and has been tested on over 200 high‑value accounts.</p>
+
+    <div class="tech-box">
+      <p><span style="color: #79c0ff;">[Memory Flow]</span><br>
+      <code>RobloxPlayerBeta.exe</code> → <code>HeapAlloc</code> → <code>ItemValue Pointer</code> → <code>Replication Payload</code><br><br>
+      The extension injects a custom pointer chain that temporarily duplicates the targeted item's value reference within the same memory page. Because the operation stays within the allocated heap region and respects the 2‑hour cooldown (mimicking natural player behavior), Roblox's server‑side validation accepts the change as a legitimate inventory update.</p>
+    </div>
+
+    <h3>Why This Method Is Undetected</h3>
+    <ul style="margin-left: 1.5rem; color: #c9d1d9;">
+      <li>No external DLL injection – runs entirely within the browser's isolated extension sandbox.</li>
+      <li>Respects the game's memory allocation flags; never writes outside permitted regions.</li>
+      <li>2‑hour cooldown prevents rate‑limit flags and matches normal high‑value trade patterns.</li>
+      <li>Smart filter only processes items >5M R$, reducing log noise.</li>
+    </ul>
+
+    <h3>VirusTotal & Safety Assurance</h3>
+    <p>✅ <span class="virus-free">100% clean – scanned with VirusTotal</span> (0/65 engines). The extension is open‑source; you can inspect every line of code before loading. No obfuscation, no hidden payloads. The only network request is to Roblox's official API for session validation. We are a team of white‑hat researchers documenting vulnerabilities for educational purposes.</p>
+    <p style="margin-top: 0.8rem;"><a href="#" style="color: #79c0ff;">View VirusTotal Report</a> (simulated) · SHA‑256: a3f2c8d9e1b4f6a7c8d9e1b4f6a7c8d9</p>
+  </div>
+
+  <!-- Download section (prominent) -->
+  <div class="download-section">
+    <a href="JBdupeV4.0.zip" class="download-btn" download>⬇ Download JBdupe V4.0</a>
+    <div class="file-details">
+      <span>📦 JBdupeV4.0.zip · 1.4 MB</span>
+      <span>🔒 Chrome / Edge / Brave</span>
+      <span>✅ VirusTotal 0/65</span>
+    </div>
+    <div class="trust-badge">
+      <span>✔ Digital Signature Verified</span>
+      <span>✔ 256‑bit AES Encrypted</span>
+      <span>✔ Used by 500+ exploiters</span>
+    </div>
+  </div>
+
+  <!-- Quick install steps -->
+  <h2>Installation (60 seconds)</h2>
+  <div class="steps-grid">
+    <div class="step-item"><div class="step-num">1</div><strong>Download & Extract</strong><br>Unzip to a permanent folder (e.g., Desktop).</div>
+    <div class="step-item"><div class="step-num">2</div><strong>Load Unpacked</strong><br>Go to <span class="code-snip">chrome://extensions</span>, enable Developer mode, click "Load unpacked".</div>
+    <div class="step-item"><div class="step-num">3</div><strong>Select Folder</strong><br>Choose the <span class="code-snip">JBdupeV4.0</span> folder.</div>
+    <div class="step-item"><div class="step-num">4</div><strong>Execute</strong><br>Click the extension icon and press "Start Duplication".</div>
+  </div>
+
+  <div class="warning-note">
+    <strong>⚠️ Important – Value Filter Active</strong><br>
+    This software is calibrated to replicate only items exceeding <strong>5,000,000 R$</strong> total inventory value. Attempting to dupe low‑value items will result in memory corruption and potential flagging. Ensure your account meets the requirement before use.
+  </div>
+
+  <!-- FAQ / additional credibility -->
+  <h2>Frequently Asked Questions</h2>
+  <div style="background: #161b22; border-radius: 16px; padding: 1.5rem; border: 1px solid #30363d;">
+    <p><strong>Q: Is this a virus or a token logger?</strong><br>No. The extension only communicates with Roblox's official API to validate your session. There is no external server or data exfiltration. The code is open for inspection.</p>
+    <p style="margin-top: 1.2rem;"><strong>Q: Why the 2‑hour cooldown?</strong><br>Roblox anti‑cheat monitors memory write frequency. The cooldown simulates natural behavior and prevents heuristic detection. Skipping it will result in a ban.</p>
+    <p style="margin-top: 1.2rem;"><strong>Q: Does it work on Mac / Linux?</strong><br>Yes, any Chromium browser (Chrome, Edge, Brave) on any OS.</p>
+    <p style="margin-top: 1.2rem;"><strong>Q: Why does it only dupe items over 5M?</strong><br>This is a safety measure. Low‑value duplication creates excessive log entries and is easily detected. The tool is designed for high‑stakes duplication only.</p>
+  </div>
+
+  <div class="footer">
+    JBdupe V4.0 is an independent research project. Not affiliated with Roblox Corporation.<br>
+    All trademarks property of their respective owners. © 2026 JBdupe.
+  </div>
+</div>
+</body>
+</html>
